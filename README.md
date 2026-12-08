@@ -5,7 +5,7 @@
 
 <p align="center">
     <a href="https://kagnlp.github.io/WebOperator">🌐 Website</a> •
-    <a href="https://arxiv.org/abs/2512.12692">📃 Paper</a> •
+    <a href="https://openreview.net/forum?id=tp81dokvO9">📃 Paper (TMLR 2026)</a> •
     <a href="https://github.com/kagnlp/WebOperator">💻 Code</a> •
     <a href="https://huggingface.co/datasets/mahirlabibdihan/weboperator-experiments">🗂️ Trajectories</a> •
     <a href="https://github.com/mahirlabibdihan/WebReplayBench">🧪 WebReplayBench</a>
@@ -389,10 +389,12 @@ reddit -> 504 Gateway Time-out -->
 Please cite our paper:
 
 ```
-@article{dihan2025weboperator,
+@article{dihan2026weboperator,
   title={WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment},
-  author={Dihan, Mahir Labib and Hashem, Tanzima and Ali, Mohammed Eunus and Parvez, Md Rizwan},
-  journal={arXiv preprint arXiv:2512.12692},
-  year={2025}
+  author={Mahir Labib Dihan and Tanzima Hashem and Mohammed Eunus Ali and Md Rizwan Parvez},
+  journal={Transactions on Machine Learning Research},
+  issn={2835-8856},
+  year={2026},
+  url={https://openreview.net/forum?id=tp81dokvO9}
 }
 ```
